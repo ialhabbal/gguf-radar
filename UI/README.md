@@ -4,9 +4,8 @@ A small Windows desktop interface for the existing `gguf-radar` command-line too
 
 ## Requirements
 
-- Windows
-- Python 3 with Tkinter available (`py -3`)
-- `gguf-radar.exe` at `L:\gguf-radar\venv\Scripts\gguf-radar.exe`
+- Packaged executable: Windows 11; no Python, virtual environment, or separate `gguf-radar` install is needed.
+- Running from source: Python 3 with Tkinter and `gguf-radar.exe` at `L:\gguf-radar\venv\Scripts\gguf-radar.exe`.
 
 ## Run
 
@@ -22,9 +21,15 @@ For troubleshooting, double-click `run-debug.bat` to run `py -3 app.py` with a v
 4. Check the verdict, complete command output, and scan history in the main window. Select a history row to show that scan's saved details and output.
 5. Click **Clear** to clear the selected file and current result.
 
-Scans and sanitization run in a background thread. File paths are passed to `gguf-radar` as individual subprocess arguments with `shell=False`, including paths that contain spaces. Scan history is stored in `history.json` beside `app.py`; it retains up to 100 newest scans. **Remove selected** deletes one row, and **Clear History** asks for confirmation before deleting all rows.
+Scans and sanitization run in a background thread. When running from source, file paths are passed to `gguf-radar` as individual subprocess arguments with `shell=False`; the packaged app calls the bundled `gguf_radar` CLI in-process. Both modes preserve paths that contain spaces. Scan history retains up to 100 newest scans. **Remove selected** deletes one row, and **Clear History** asks for confirmation before deleting all rows.
 
 The selected theme and most recently selected file folder are saved in `settings.json`. The file picker reopens in that folder; if it is unavailable, the app tries `L:\LLM`, then Documents.
+
+## Build and distribute the standalone executable
+
+From the `ui` folder, run `build-exe.bat`. It uses the repository's `venv` and installs PyInstaller there if needed. The spec builds `dist\GGUF-Radar-UI.exe` as a single-file, windowed application. To distribute the app, send only `GGUF-Radar-UI.exe`; the recipient does not need Python, a venv, or a separate `gguf-radar` installation.
+
+In the packaged app, `history.json` and `settings.json` are saved next to `GGUF-Radar-UI.exe`. When running from source, they remain next to `app.py`.
 
 ## Manual acceptance checks
 

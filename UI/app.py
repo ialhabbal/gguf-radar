@@ -1,10 +1,13 @@
+import io
 import json
 import os
 import queue
 import re
 import subprocess
+import sys
 import threading
 import tkinter as tk
+from contextlib import redirect_stderr, redirect_stdout
 from datetime import datetime
 from tkinter import filedialog, messagebox, ttk
 
@@ -15,12 +18,28 @@ except ImportError:
 
 
 APP_TITLE = "GGUF Radar UI"
-RADAR_EXE = r"L:\gguf-radar\venv\Scripts\gguf-radar.exe"
-APP_DIRECTORY = os.path.dirname(os.path.abspath(__file__))
+DEV_RADAR_EXE = r"L:\gguf-radar\venv\Scripts\gguf-radar.exe"
+APP_DIRECTORY = (
+    os.path.dirname(os.path.abspath(sys.executable))
+    if hasattr(sys, "_MEIPASS")
+    else os.path.dirname(os.path.abspath(__file__))
+)
 HISTORY_FILE = os.path.join(APP_DIRECTORY, "history.json")
 SETTINGS_FILE = os.path.join(APP_DIRECTORY, "settings.json")
 HISTORY_LIMIT = 100
 PREVIEW_LIMIT = 500
+
+
+def get_radar_exe() -> str | None:
+    if hasattr(sys, "_MEIPASS"):
+        return None
+    return DEV_RADAR_EXE
+
+
+def get_asset_path(filename: str = "logo.png") -> str:
+    base_directory = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))
+    return os.path.join(base_directory, "assets", filename)
+
 
 THEMES = {
     "Dark": {
@@ -80,6 +99,8 @@ class RadarApp:
         self.root.title(APP_TITLE)
         self.root.geometry("900x600")
         self.root.minsize(760, 500)
+        self.window_icon = None
+        self.logo_image = self._load_logo()
         self.settings = self._load_settings()
         self.palette = THEMES["Dark"]
 
@@ -94,6 +115,16 @@ class RadarApp:
         self._build_ui()
         self.apply_theme()
         self._refresh_history()
+
+    def _load_logo(self):
+        try:
+            image = tk.PhotoImage(file=get_asset_path())
+        except (OSError, tk.TclError):
+            return None
+        self.window_icon = image
+        self.root.iconphoto(True, image)
+        scale = max(1, (max(image.width(), image.height()) + 63) // 64)
+        return image.subsample(scale, scale)
 
     def _track_theme(self, widget, role):
         self.theme_widgets[widget] = role
@@ -292,12 +323,23 @@ class RadarApp:
 
     def _build_ui(self):
         self.root.columnconfigure(0, weight=1)
-        self.root.rowconfigure(4, weight=1)
+        self.root.rowconfigure(5, weight=1)
+
+        header = self._track_theme(tk.Frame(self.root, padx=14), "background")
+        header.grid(row=0, column=0, sticky="ew", padx=14, pady=(10, 4))
+        if self.logo_image is not None:
+            self._track_theme(
+                tk.Label(header, image=self.logo_image), "background_label"
+            ).pack(side="left", padx=(0, 10))
+        self._track_theme(
+            tk.Label(header, text=APP_TITLE, font=("Segoe UI", 17, "bold")),
+            "background_label",
+        ).pack(side="left")
 
         file_panel = self._track_theme(
             tk.Frame(self.root, padx=14, pady=12), "panel"
         )
-        file_panel.grid(row=0, column=0, sticky="ew", padx=14, pady=(14, 8))
+        file_panel.grid(row=1, column=0, sticky="ew", padx=14, pady=(4, 8))
         file_panel.columnconfigure(1, weight=1)
 
         self.select_button = self._track_theme(
@@ -375,7 +417,7 @@ class RadarApp:
         )
 
         actions = self._track_theme(tk.Frame(self.root), "background")
-        actions.grid(row=1, column=0, sticky="ew", padx=14, pady=(0, 8))
+        actions.grid(row=2, column=0, sticky="ew", padx=14, pady=(0, 8))
         self.scan_button = self._track_theme(
             tk.Button(
                 actions,
@@ -419,7 +461,7 @@ class RadarApp:
         self.clear_button.pack(side="right")
 
         status_row = self._track_theme(tk.Frame(self.root), "background")
-        status_row.grid(row=2, column=0, sticky="ew", padx=16, pady=(0, 7))
+        status_row.grid(row=3, column=0, sticky="ew", padx=16, pady=(0, 7))
         status_row.columnconfigure(1, weight=1)
         self.status_label = self._track_theme(
             tk.Label(status_row, text="Ready", font=("Segoe UI", 10)),
@@ -445,7 +487,7 @@ class RadarApp:
             ),
             "result",
         )
-        self.result_card.grid(row=3, column=0, sticky="ew", padx=14, pady=(0, 8))
+        self.result_card.grid(row=4, column=0, sticky="ew", padx=14, pady=(0, 8))
 
         content = self._track_theme(
             tk.PanedWindow(
@@ -457,7 +499,7 @@ class RadarApp:
             ),
             "background",
         )
-        content.grid(row=4, column=0, sticky="nsew", padx=14, pady=(0, 14))
+        content.grid(row=5, column=0, sticky="nsew", padx=14, pady=(0, 14))
 
         output_panel = self._track_theme(tk.Frame(content), "panel")
         output_panel.rowconfigure(1, weight=1)
@@ -601,7 +643,7 @@ class RadarApp:
     def _scan_file(self):
         if not self.selected_file:
             return
-        self._start_command("scan", [RADAR_EXE, "scan", self.selected_file])
+        self._start_command("scan", ["scan", "--no-color", self.selected_file])
 
     def _sanitize_file(self):
         if not self.selected_file:
@@ -620,7 +662,7 @@ class RadarApp:
             return
         self._start_command(
             "sanitize",
-            [RADAR_EXE, "sanitize", self.selected_file, "-o", output_file],
+            ["sanitize", self.selected_file, "-o", output_file],
         )
 
     def _start_command(self, operation, command):
@@ -639,9 +681,18 @@ class RadarApp:
         self.root.after(100, self._check_command_result)
 
     def _run_command(self, operation, command):
+        if hasattr(sys, "_MEIPASS"):
+            self._run_bundled_command(operation, command)
+            return
+
+        radar_exe = get_radar_exe()
+        if radar_exe is None:
+            error = "The bundled scanner is not available in this execution mode."
+            self.result_queue.put((operation, None, error, error))
+            return
         try:
             completed = subprocess.run(
-                command,
+                [radar_exe] + command,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
                 text=True,
@@ -657,11 +708,35 @@ class RadarApp:
                 output += completed.stderr
             self.result_queue.put((operation, completed.returncode, output, None))
         except FileNotFoundError:
-            error = "gguf-radar not found at {}".format(RADAR_EXE)
+            error = "gguf-radar not found at {}".format(radar_exe)
             self.result_queue.put((operation, None, error, error))
         except OSError as exc:
             error = "Unable to run gguf-radar: {}".format(exc)
             self.result_queue.put((operation, None, error, error))
+
+    def _run_bundled_command(self, operation, command):
+        stdout = io.StringIO()
+        stderr = io.StringIO()
+        try:
+            from gguf_radar.cli import main as radar_main
+
+            with redirect_stdout(stdout), redirect_stderr(stderr):
+                returncode = radar_main(command)
+        except Exception as exc:
+            error = "Unable to run bundled gguf-radar: {}".format(exc)
+            details = stderr.getvalue()
+            if details:
+                error = "{}\n{}".format(error, details)
+            self.result_queue.put((operation, None, error, error))
+            return
+
+        output = stdout.getvalue()
+        error_output = stderr.getvalue()
+        if error_output:
+            if output and not output.endswith("\n"):
+                output += "\n"
+            output += error_output
+        self.result_queue.put((operation, returncode, output, None))
 
     def _check_command_result(self):
         try:
@@ -674,7 +749,8 @@ class RadarApp:
         self.busy = False
         self._set_controls_enabled(True)
         self._set_output(output)
-        if error or returncode != 0:
+        valid_return_codes = (0, 2) if operation == "scan" else (0,)
+        if error or returncode not in valid_return_codes:
             verdict = "ERROR"
         elif operation == "sanitize":
             verdict = self._parse_verdict(output) or "SANITIZE COMPLETE"
