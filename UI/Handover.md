@@ -25,4 +25,4 @@ The user confirmed that the v1 app is working and accepted: the file picker, sca
 
 **v1 status: stable and accepted.**
 
-The v1 merge hash is recorded here by a follow-up branch after the initial no-ff integration merge. This avoids committing directly to `main`.
+The v1 no-ff merge commit on `main` is `51c144512403f40828f275b9c72bb7e271879bf9`. This hash was recorded on a follow-up documentation branch; no changes were committed directly to `main`.
