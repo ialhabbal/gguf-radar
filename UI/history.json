@@ -1,7 +1,389 @@
 [
   {
-    "file": "Hemmingway-1-heretic-Q4_K_M.gguf",
+    "file_path": "H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\mmproj-BF16.gguf",
+    "file_name": "mmproj-BF16.gguf",
+    "file_size_gb": 0.8584046959877014,
     "verdict": "CLEAN",
-    "time": "2026-11-28 15:38:55"
+    "timestamp": "2026-11-28 20:00:14",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\mmproj-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\mmproj-BF16.gguf\n      Info: GGUF v3, arch=clip, size=921.71 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\mmproj-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\mmproj-BF16.gguf\n      Info: GGUF v3, arch=clip, size=921.71 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\Qwen3.5-9B-Q5_K_M.gguf",
+    "file_name": "Qwen3.5-9B-Q5_K_M.gguf",
+    "file_size_gb": 6.126092165708542,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 20:00:07",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\Qwen3.5-9B-Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\Qwen3.5-9B-Q5_K_M.gguf\n      Info: GGUF v3, arch=qwen35, size=6.58 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\Qwen3.5-9B-Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\unsloth\\Qwen3.5-9B-GGUF\\Qwen3.5-9B-Q5_K_M.gguf\n      Info: GGUF v3, arch=qwen35, size=6.58 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\unsloth\\GLM-4.6V-Flash-GGUF\\GLM-4.6V-Flash-Q5_K_M.gguf",
+    "file_name": "GLM-4.6V-Flash-Q5_K_M.gguf",
+    "file_size_gb": 6.5666823387146,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:59:57",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\unsloth\\GLM-4.6V-Flash-GGUF\\GLM-4.6V-Flash-Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\unsloth\\GLM-4.6V-Flash-GGUF\\GLM-4.6V-Flash-Q5_K_M.gguf\n      Info: GGUF v3, arch=glm4, size=7.05 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\unsloth\\GLM-4.6V-Flash-GGUF\\GLM-4.6V-Flash-Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\unsloth\\GLM-4.6V-Flash-GGUF\\GLM-4.6V-Flash-Q5_K_M.gguf\n      Info: GGUF v3, arch=glm4, size=7.05 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\TheDrummer\\Rocinante-XL-16B-v1-GGUF\\Rocinante-XL-16B-v1a-Q8_0.gguf",
+    "file_name": "Rocinante-XL-16B-v1a-Q8_0.gguf",
+    "file_size_gb": 15.905425816774368,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:59:34",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\TheDrummer\\Rocinante-XL-16B-v1-GGUF\\Rocinante-XL-16B-v1a-Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\TheDrummer\\Rocinante-XL-16B-v1-GGUF\\Rocinante-XL-16B-v1a-Q8_0.gguf\n      Info: GGUF v3, arch=llama, size=17.08 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\TheDrummer\\Rocinante-XL-16B-v1-GGUF\\Rocinante-XL-16B-v1a-Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\TheDrummer\\Rocinante-XL-16B-v1-GGUF\\Rocinante-XL-16B-v1a-Q8_0.gguf\n      Info: GGUF v3, arch=llama, size=17.08 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\mmproj-Qwen3VL-4B-Instruct-F16.gguf",
+    "file_name": "mmproj-Qwen3VL-4B-Instruct-F16.gguf",
+    "file_size_gb": 0.7787535488605499,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:57:57",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\mmproj-Qwen3VL-4B-Instruct-F16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\mmproj-Qwen3VL-4B-Instruct-F16.gguf\n      Info: GGUF v3, arch=clip, size=836.18 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\mmproj-Qwen3VL-4B-Instruct-F16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\mmproj-Qwen3VL-4B-Instruct-F16.gguf\n      Info: GGUF v3, arch=clip, size=836.18 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+    "file_name": "Qwen3VL-4B-Instruct-Q4_K_M.gguf",
+    "file_size_gb": 2.3257747888565063,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:57:50",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\Qwen3VL-4B-Instruct-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\Qwen3VL-4B-Instruct-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen3vl, size=2.50 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\Qwen3VL-4B-Instruct-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\Qwen\\Qwen3-VL-4B-Instruct-GGUF\\Qwen3VL-4B-Instruct-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen3vl, size=2.50 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-mmproj-BF16.gguf",
+    "file_name": "Ternary-Bonsai-27B-mmproj-BF16.gguf",
+    "file_size_gb": 0.8671970665454865,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:57:31",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-mmproj-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-mmproj-BF16.gguf\n      Info: GGUF v3, arch=clip, size=931.15 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-mmproj-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-mmproj-BF16.gguf\n      Info: GGUF v3, arch=clip, size=931.15 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-heretic-ja-Q2_g64.gguf",
+    "file_name": "Ternary-Bonsai-27B-heretic-ja-Q2_g64.gguf",
+    "file_size_gb": 7.064389586448669,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:57:20",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-heretic-ja-Q2_g64.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-heretic-ja-Q2_g64.gguf\n      Info: GGUF v3, arch=qwen35, size=7.59 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-heretic-ja-Q2_g64.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\OS-Software\\Ternary-Bonsai-27B-heretic-ja-GGUF\\Ternary-Bonsai-27B-heretic-ja-Q2_g64.gguf\n      Info: GGUF v3, arch=qwen35, size=7.59 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf",
+    "file_name": "Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf",
+    "file_size_gb": 1.5160509049892426,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:57:07",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf\n      Info: GGUF v3, arch=clip, size=1.63 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf\n      Info: GGUF v3, arch=clip, size=1.63 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.gguf",
+    "file_name": "Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.gguf",
+    "file_size_gb": 3.9864394068717957,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:57:02",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.gguf\n      Info: GGUF v3, arch=qwen3vl, size=4.28 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-4B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.gguf\n      Info: GGUF v3, arch=qwen3vl, size=4.28 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf",
+    "file_name": "Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf",
+    "file_size_gb": 1.5160509049892426,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:56:37",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf\n      Info: GGUF v3, arch=clip, size=1.63 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-4B-Instruct-abliterated-Q8_0.mmproj-F32.gguf\n      Info: GGUF v3, arch=clip, size=1.63 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-2B-Instruct-abliterated-Q8_0.gguf",
+    "file_name": "Huihui-Qwen3-VL-2B-Instruct-abliterated-Q8_0.gguf",
+    "file_size_gb": 1.708444207906723,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:56:32",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-2B-Instruct-abliterated-Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-2B-Instruct-abliterated-Q8_0.gguf\n      Info: GGUF v3, arch=qwen3vl, size=1.83 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-2B-Instruct-abliterated-Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\noctrex\\Huihui-Qwen3-VL-2B-Instruct-abliterated-GGUF\\Huihui-Qwen3-VL-2B-Instruct-abliterated-Q8_0.gguf\n      Info: GGUF v3, arch=qwen3vl, size=1.83 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\mudler\\Qwen3-Coder-30B-APEX-GGUF\\Qwen3-Coder-30B-APEX-Mini.gguf",
+    "file_name": "Qwen3-Coder-30B-APEX-Mini.gguf",
+    "file_size_gb": 11.288560062646866,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:56:08",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\mudler\\Qwen3-Coder-30B-APEX-GGUF\\Qwen3-Coder-30B-APEX-Mini.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mudler\\Qwen3-Coder-30B-APEX-GGUF\\Qwen3-Coder-30B-APEX-Mini.gguf\n      Info: GGUF v3, arch=qwen3moe, size=12.12 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\mudler\\Qwen3-Coder-30B-APEX-GGUF\\Qwen3-Coder-30B-APEX-Mini.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mudler\\Qwen3-Coder-30B-APEX-GGUF\\Qwen3-Coder-30B-APEX-Mini.gguf\n      Info: GGUF v3, arch=qwen3moe, size=12.12 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.mmproj-f16.gguf",
+    "file_name": "Qwen3-VL-8B-Instruct-abliterated-v2.0.mmproj-f16.gguf",
+    "file_size_gb": 1.0794311463832855,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:55:39",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.mmproj-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.mmproj-f16.gguf\n      Info: GGUF v3, arch=clip, size=1.16 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.mmproj-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.mmproj-f16.gguf\n      Info: GGUF v3, arch=clip, size=1.16 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.Q5_K_M.gguf",
+    "file_name": "Qwen3-VL-8B-Instruct-abliterated-v2.0.Q5_K_M.gguf",
+    "file_size_gb": 5.449275106191635,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:55:33",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.Q5_K_M.gguf\n      Info: GGUF v3, arch=qwen3vl, size=5.85 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen3-VL-8B-Instruct-abliterated-v2.0-GGUF\\Qwen3-VL-8B-Instruct-abliterated-v2.0.Q5_K_M.gguf\n      Info: GGUF v3, arch=qwen3vl, size=5.85 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.mmproj-f16.gguf",
+    "file_name": "Qwen2.5-VL-7B-Instruct-abliterated.mmproj-f16.gguf",
+    "file_size_gb": 1.261162519454956,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:55:24",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.mmproj-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.mmproj-f16.gguf\n      Info: GGUF v3, arch=clip, size=1.35 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.mmproj-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.mmproj-f16.gguf\n      Info: GGUF v3, arch=clip, size=1.35 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.Q8_0.gguf",
+    "file_name": "Qwen2.5-VL-7B-Instruct-abliterated.Q8_0.gguf",
+    "file_size_gb": 7.542339712381363,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:55:14",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.Q8_0.gguf\n      Info: GGUF v3, arch=qwen2vl, size=8.10 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Qwen2.5-VL-7B-Instruct-abliterated-GGUF\\Qwen2.5-VL-7B-Instruct-abliterated.Q8_0.gguf\n      Info: GGUF v3, arch=qwen2vl, size=8.10 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\mmproj-BF16.gguf",
+    "file_name": "mmproj-BF16.gguf",
+    "file_size_gb": 1.1127706170082092,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:54:16",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\mmproj-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\mmproj-BF16.gguf\n      Info: GGUF v3, arch=clip, size=1.19 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\mmproj-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\mmproj-BF16.gguf\n      Info: GGUF v3, arch=clip, size=1.19 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\gemma-4-31B-it-heretic.i1-Q4_K_M.gguf",
+    "file_name": "gemma-4-31B-it-heretic.i1-Q4_K_M.gguf",
+    "file_size_gb": 17.403683602809906,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:54:12",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\gemma-4-31B-it-heretic.i1-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\gemma-4-31B-it-heretic.i1-Q4_K_M.gguf\n      Info: GGUF v3, arch=gemma4, size=18.69 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\gemma-4-31B-it-heretic.i1-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\gemma-4-31B-it-heretic-i1-GGUF\\gemma-4-31B-it-heretic.i1-Q4_K_M.gguf\n      Info: GGUF v3, arch=gemma4, size=18.69 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\mradermacher\\Captain-Eris_Violet-V0.420-12B-i1-GGUF\\Captain-Eris_Violet-V0.420-12B.i1-Q4_K_M.gguf",
+    "file_name": "Captain-Eris_Violet-V0.420-12B.i1-Q4_K_M.gguf",
+    "file_size_gb": 6.963693231344223,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:53:29",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Captain-Eris_Violet-V0.420-12B-i1-GGUF\\Captain-Eris_Violet-V0.420-12B.i1-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Captain-Eris_Violet-V0.420-12B-i1-GGUF\\Captain-Eris_Violet-V0.420-12B.i1-Q4_K_M.gguf\n      Info: GGUF v3, arch=llama, size=7.48 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Captain-Eris_Violet-V0.420-12B-i1-GGUF\\Captain-Eris_Violet-V0.420-12B.i1-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\mradermacher\\Captain-Eris_Violet-V0.420-12B-i1-GGUF\\Captain-Eris_Violet-V0.420-12B.i1-Q4_K_M.gguf\n      Info: GGUF v3, arch=llama, size=7.48 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\mmproj-Bonsai-27B-BF16.gguf",
+    "file_name": "mmproj-Bonsai-27B-BF16.gguf",
+    "file_size_gb": 0.867197185754776,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:52:40",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\mmproj-Bonsai-27B-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\mmproj-Bonsai-27B-BF16.gguf\n      Info: GGUF v3, arch=clip, size=931.15 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\mmproj-Bonsai-27B-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\mmproj-Bonsai-27B-BF16.gguf\n      Info: GGUF v3, arch=clip, size=931.15 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\Bonsai-27B-Q1_0.gguf",
+    "file_name": "Bonsai-27B-Q1_0.gguf",
+    "file_size_gb": 3.542241245508194,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:52:34",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\Bonsai-27B-Q1_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\Bonsai-27B-Q1_0.gguf\n      Info: GGUF v3, arch=qwen35, size=3.80 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\Bonsai-27B-Q1_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\lmstudio-community\\Bonsai-27B-GGUF\\Bonsai-27B-Q1_0.gguf\n      Info: GGUF v3, arch=qwen35, size=3.80 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\LessThanThreeAI\\Qwen3.8-27B-Humanlike-Chat-GGUF\\Qwen3.8-27B-Humanlike-Chat-Q4_K_M.gguf",
+    "file_name": "Qwen3.8-27B-Humanlike-Chat-Q4_K_M.gguf",
+    "file_size_gb": 15.421953618526459,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:52:19",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\LessThanThreeAI\\Qwen3.8-27B-Humanlike-Chat-GGUF\\Qwen3.8-27B-Humanlike-Chat-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\LessThanThreeAI\\Qwen3.8-27B-Humanlike-Chat-GGUF\\Qwen3.8-27B-Humanlike-Chat-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen35, size=16.56 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\LessThanThreeAI\\Qwen3.8-27B-Humanlike-Chat-GGUF\\Qwen3.8-27B-Humanlike-Chat-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\LessThanThreeAI\\Qwen3.8-27B-Humanlike-Chat-GGUF\\Qwen3.8-27B-Humanlike-Chat-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen35, size=16.56 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\juan1995-dev\\supergemma4-26b-uncensored-fast-v2-Q4_K_M_GGUF\\supergemma4-26b-uncensored-fast-v2-Q4_K_M.gguf",
+    "file_name": "supergemma4-26b-uncensored-fast-v2-Q4_K_M.gguf",
+    "file_size_gb": 15.642508149147034,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:51:38",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\juan1995-dev\\supergemma4-26b-uncensored-fast-v2-Q4_K_M_GGUF\\supergemma4-26b-uncensored-fast-v2-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\juan1995-dev\\supergemma4-26b-uncensored-fast-v2-Q4_K_M_GGUF\\supergemma4-26b-uncensored-fast-v2-Q4_K_M.gguf\n      Info: GGUF v3, arch=gemma4, size=16.80 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\juan1995-dev\\supergemma4-26b-uncensored-fast-v2-Q4_K_M_GGUF\\supergemma4-26b-uncensored-fast-v2-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\juan1995-dev\\supergemma4-26b-uncensored-fast-v2-Q4_K_M_GGUF\\supergemma4-26b-uncensored-fast-v2-Q4_K_M.gguf\n      Info: GGUF v3, arch=gemma4, size=16.80 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\mmproj-F16.gguf",
+    "file_name": "mmproj-F16.gguf",
+    "file_size_gb": 0.8639012575149536,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:50:39",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\mmproj-F16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\mmproj-F16.gguf\n      Info: GGUF v3, arch=clip, size=927.61 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\mmproj-F16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\mmproj-F16.gguf\n      Info: GGUF v3, arch=clip, size=927.61 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\Qwen3.8-27B-Uncensored-noMTP-Q4_K_M.gguf",
+    "file_name": "Qwen3.8-27B-Uncensored-noMTP-Q4_K_M.gguf",
+    "file_size_gb": 15.410967320203781,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:50:32",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\Qwen3.8-27B-Uncensored-noMTP-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\Qwen3.8-27B-Uncensored-noMTP-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen35, size=16.55 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\Qwen3.8-27B-Uncensored-noMTP-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\JonathanColetti\\Qwen3.8-27B-Uncensored-GGUF\\Qwen3.8-27B-Uncensored-noMTP-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen35, size=16.55 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q8_0.gguf",
+    "file_name": "gemma-4-12B-it-heretic-Q8_0.gguf",
+    "file_size_gb": 11.799526810646057,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:49:49",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q8_0.gguf\n      Info: GGUF v3, arch=gemma4, size=12.67 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q8_0.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q8_0.gguf\n      Info: GGUF v3, arch=gemma4, size=12.67 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q4_K_M.gguf",
+    "file_name": "gemma-4-12B-it-heretic-Q4_K_M.gguf",
+    "file_size_gb": 6.874447464942932,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:48:56",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q4_K_M.gguf\n      Info: GGUF v3, arch=gemma4, size=7.38 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\igorls\\gemma-4-12B-it-heretic-GGUF\\gemma-4-12B-it-heretic-Q4_K_M.gguf\n      Info: GGUF v3, arch=gemma4, size=7.38 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf",
+    "file_name": "mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf",
+    "file_size_gb": 0.8375226259231567,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:46:57",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf\n      Info: GGUF v3, arch=clip, size=899.28 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-f16.gguf\n      Info: GGUF v3, arch=clip, size=899.28 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf",
+    "file_name": "Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf",
+    "file_size_gb": 19.713079571723938,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:46:50",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen35moe, size=21.17 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen35moe, size=21.17 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-f16.gguf",
+    "file_name": "mmproj-Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-f16.gguf",
+    "file_size_gb": 0.863901287317276,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:45:51",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-f16.gguf\n      Info: GGUF v3, arch=clip, size=927.61 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-f16.gguf\n      Info: GGUF v3, arch=clip, size=927.61 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-Q4_K_P.gguf",
+    "file_name": "Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-Q4_K_P.gguf",
+    "file_size_gb": 16.331933200359344,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:45:43",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-Q4_K_P.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-Q4_K_P.gguf\n      Info: GGUF v3, arch=qwen35, size=17.54 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-Q4_K_P.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive\\Qwen3.6-27B-Uncensored-HauhauCS-Aggressive-Q4_K_P.gguf\n      Info: GGUF v3, arch=qwen35, size=17.54 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-BF16.gguf",
+    "file_name": "mmproj-Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-BF16.gguf",
+    "file_size_gb": 0.8584041595458984,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:44:46",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-BF16.gguf\n      Info: GGUF v3, arch=clip, size=921.70 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\mmproj-Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-BF16.gguf\n      Info: GGUF v3, arch=clip, size=921.70 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q6_K.gguf",
+    "file_name": "Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q6_K.gguf",
+    "file_size_gb": 6.853844046592712,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:44:38",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q6_K.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q6_K.gguf\n      Info: GGUF v3, arch=qwen35, size=7.36 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q6_K.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive\\Qwen3.5-9B-Uncensored-HauhauCS-Aggressive-Q6_K.gguf\n      Info: GGUF v3, arch=qwen35, size=7.36 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E4B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-f16.gguf",
+    "file_name": "mmproj-Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-f16.gguf",
+    "file_size_gb": 0.9222783446311951,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:44:25",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E4B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E4B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-f16.gguf\n      Info: GGUF v3, arch=clip, size=990.29 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E4B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E4B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E4B-Uncensored-HauhauCS-Aggressive-f16.gguf\n      Info: GGUF v3, arch=clip, size=990.29 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E2B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E2B-Uncensored-HauhauCS-Aggressive-f16.gguf",
+    "file_name": "mmproj-Gemma-4-E2B-Uncensored-HauhauCS-Aggressive-f16.gguf",
+    "file_size_gb": 0.9178838133811951,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:43:07",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E2B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E2B-Uncensored-HauhauCS-Aggressive-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E2B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E2B-Uncensored-HauhauCS-Aggressive-f16.gguf\n      Info: GGUF v3, arch=clip, size=985.57 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E2B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E2B-Uncensored-HauhauCS-Aggressive-f16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\HauhauCS\\Gemma-4-E2B-Uncensored-HauhauCS-Aggressive\\mmproj-Gemma-4-E2B-Uncensored-HauhauCS-Aggressive-f16.gguf\n      Info: GGUF v3, arch=clip, size=985.57 MB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-mmproj-BF16.gguf",
+    "file_name": "gemma-4-26B-A4B-it-mmproj-BF16.gguf",
+    "file_size_gb": 1.1127706170082092,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:36:37",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-mmproj-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-mmproj-BF16.gguf\n      Info: GGUF v3, arch=clip, size=1.19 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-mmproj-BF16.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-mmproj-BF16.gguf\n      Info: GGUF v3, arch=clip, size=1.19 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-heretic-ara-v2-Q5_K_M.gguf",
+    "file_name": "gemma-4-26B-A4B-it-heretic-ara-v2-Q5_K_M.gguf",
+    "file_size_gb": 18.516169637441635,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:36:30",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-heretic-ara-v2-Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-heretic-ara-v2-Q5_K_M.gguf\n      Info: GGUF v3, arch=gemma4, size=19.88 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-heretic-ara-v2-Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\DavCd\\gemma-4-26B-A4B-it-heretic-ara-v2-GGUF\\gemma-4-26B-A4B-it-heretic-ara-v2-Q5_K_M.gguf\n      Info: GGUF v3, arch=gemma4, size=19.88 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Snowpiercer-15B-v4-GGUF\\TheDrummer_Snowpiercer-15B-v4-Q5_K_M.gguf",
+    "file_name": "TheDrummer_Snowpiercer-15B-v4-Q5_K_M.gguf",
+    "file_size_gb": 9.922869801521301,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:36:05",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Snowpiercer-15B-v4-GGUF\\TheDrummer_Snowpiercer-15B-v4-Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Snowpiercer-15B-v4-GGUF\\TheDrummer_Snowpiercer-15B-v4-Q5_K_M.gguf\n      Info: GGUF v3, arch=llama, size=10.65 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Snowpiercer-15B-v4-GGUF\\TheDrummer_Snowpiercer-15B-v4-Q5_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Snowpiercer-15B-v4-GGUF\\TheDrummer_Snowpiercer-15B-v4-Q5_K_M.gguf\n      Info: GGUF v3, arch=llama, size=10.65 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Skyfall-31B-v4.2-GGUF\\TheDrummer_Skyfall-31B-v4.2-Q4_K_M.gguf",
+    "file_name": "TheDrummer_Skyfall-31B-v4.2-Q4_K_M.gguf",
+    "file_size_gb": 17.97093266248703,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:35:53",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Skyfall-31B-v4.2-GGUF\\TheDrummer_Skyfall-31B-v4.2-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Skyfall-31B-v4.2-GGUF\\TheDrummer_Skyfall-31B-v4.2-Q4_K_M.gguf\n      Info: GGUF v3, arch=llama, size=19.30 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Skyfall-31B-v4.2-GGUF\\TheDrummer_Skyfall-31B-v4.2-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\bartowski\\TheDrummer_Skyfall-31B-v4.2-GGUF\\TheDrummer_Skyfall-31B-v4.2-Q4_K_M.gguf\n      Info: GGUF v3, arch=llama, size=19.30 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\arelath\\Hemmingway-1-heretic-GGUF\\Hemmingway-1-heretic-Q4_K_M.gguf",
+    "file_name": "Hemmingway-1-heretic-Q4_K_M.gguf",
+    "file_size_gb": 15.656197786331177,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:34:17",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\arelath\\Hemmingway-1-heretic-GGUF\\Hemmingway-1-heretic-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\arelath\\Hemmingway-1-heretic-GGUF\\Hemmingway-1-heretic-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen35, size=16.81 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\arelath\\Hemmingway-1-heretic-GGUF\\Hemmingway-1-heretic-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\arelath\\Hemmingway-1-heretic-GGUF\\Hemmingway-1-heretic-Q4_K_M.gguf\n      Info: GGUF v3, arch=qwen35, size=16.81 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\mmproj-Muse-Glimmer-30B-Q4_K_M.gguf",
+    "file_name": "mmproj-Muse-Glimmer-30B-Q4_K_M.gguf",
+    "file_size_gb": 1.304157942533493,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:33:32",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\mmproj-Muse-Glimmer-30B-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\mmproj-Muse-Glimmer-30B-Q4_K_M.gguf\n      Info: GGUF v3, arch=clip, size=1.40 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\mmproj-Muse-Glimmer-30B-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\mmproj-Muse-Glimmer-30B-Q4_K_M.gguf\n      Info: GGUF v3, arch=clip, size=1.40 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
+  },
+  {
+    "file_path": "H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\Muse-Glimmer-30B-Heretic-Q4_K_M.gguf",
+    "file_name": "Muse-Glimmer-30B-Heretic-Q4_K_M.gguf",
+    "file_size_gb": 15.772219270467758,
+    "verdict": "CLEAN",
+    "timestamp": "2026-11-28 19:33:19",
+    "raw_output_preview": "[CLEAN] H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\Muse-Glimmer-30B-Heretic-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\Muse-Glimmer-30B-Heretic-Q4_K_M.gguf\n      Info: GGUF v3, arch=muse-glimmer, size=16.94 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n",
+    "raw_output": "[CLEAN] H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\Muse-Glimmer-30B-Heretic-Q4_K_M.gguf\n  [CLEAN] H:\\Work Area\\LLMs\\0bserverx\\Muse-Glimmer-30B-Heretic-Uncensored-GGUF\\Muse-Glimmer-30B-Heretic-Q4_K_M.gguf\n      Info: GGUF v3, arch=muse-glimmer, size=16.94 GB, alignment=32B\n\nSummary (unauthenticated (public API)): 1 target(s) | MALICIOUS=0 SUSPICIOUS=0 CLEAN=1 ERROR=0\n"
   }
 ]
